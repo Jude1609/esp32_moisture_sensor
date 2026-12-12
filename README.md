@@ -12,6 +12,8 @@ A low-cost **auto-irrigation controller**: reads soil-moisture on an analog pin 
 - Serial monitor reports moisture + relay state every second
 
 ## Wiring
+![Wiring](docs/wiring.png)
+
 | Sensor/Relay | Board |
 |---|---|
 | Moisture AO | A0 |

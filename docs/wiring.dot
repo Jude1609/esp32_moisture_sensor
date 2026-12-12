@@ -1,0 +1,10 @@
+digraph G { bgcolor="#0b1220"; pad=0.3; nodesep=0.4; ranksep=0.7; node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=12, color="#22d3ee", fillcolor="#0f1b2d", fontcolor="#e6f6ff", penwidth=1.6]; edge [color="#3b5b7a", penwidth=1.6, fontcolor="#9fb6cf", fontsize=10];
+  node [shape=box];
+  board [label="NodeMCU ESP8266", fillcolor="#12263a", color="#34d399"];
+  soil  [label="Soil moisture sensor", fillcolor="#1a1440", color="#a78bfa"];
+  relay [label="Relay module", fillcolor="#1a1440", color="#a78bfa"];
+  pump  [label="Water pump", fillcolor="#1a1440", color="#a78bfa"];
+  soil -> board [label="AO → A0\n3V3 / GND"];
+  board -> relay [label="GPIO4 (D2) → IN"];
+  relay -> pump [label="NO contacts\n5V supply"];
+}
